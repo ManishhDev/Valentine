@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine? 💘</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Container (for animations) -->
+    <div id="hearts-container" aria-hidden="true"></div>
+
+    <!-- Main Card -->
+    <div class="card">
+        <h1 class="question">Will you be my Valentine? 💘</h1>
+        
+        <!-- Buttons Container -->
+        <div class="buttons-container">
+            <!-- YES Button - Always accessible and primary -->
+            <button id="yes-btn" class="btn btn-yes">
+                Yes 💖
+            </button>
+            
+            <!-- NO Button - Playfully evades on hover -->
+            <button id="no-btn" class="btn btn-no">
+                No 💔
+            </button>
+        </div>
+
+        <!-- Success Message (hidden initially) -->
+        <div id="success-message" class="success-message" role="alert" aria-live="polite">
+            <h2>Yay! 🎉</h2>
+            <p>You've made me the happiest person! 💕</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
